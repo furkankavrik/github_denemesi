@@ -13,9 +13,13 @@ markers = [
     "bdd_fail: means only the failed scenario is run",
     "login: means only loign sceanrio is run",
     "all_arguments: means all the scenario tests under Arguments feature",
-    "bdd_outline: trigger outlined scenario",
+    "bdd_outline: triggers outlined scenario",
     "small_numbers: triggers the  test for the values in first example",
-    "big_numbers: triggers the test for the values in second example"
+    "big_numbers: triggers the test for the values in second example",
+    "komple:  triggers the  post - put - patch - delete api operations consecutively",
+    "now: this tag is created for experimental purposes while trying new feature"
     ]
+
+base_url = "https://jsonplaceholder.typicode.com"
 
 
