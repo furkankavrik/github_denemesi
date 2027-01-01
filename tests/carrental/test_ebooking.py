@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 from pprint import pprint
 
-
+@pytest.mark.iptal
 def test_deneme(yeni_sayfa):
 
     sayfa = yeni_sayfa
@@ -15,7 +15,7 @@ def test_deneme(yeni_sayfa):
    
     print(f"\n\t********{deger}*******")
 
-
+@pytest.mark.iptal
 def test_something(yeni_sayfa):
 
     print(f"\n\t test_something is active\n\n")
