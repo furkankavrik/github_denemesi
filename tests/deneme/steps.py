@@ -6,7 +6,7 @@ from pytest_bdd import given, when, then, parsers
 # ----------------   carrental_step_defs/test_login.py --------------------
 
 @given('the user is on the login page')
-def on_login_page(sayfa, docstring):
+def on_login_page(yeni_sayfa, docstring):
     """the user in on the login page."""
     print("\nthe step 1 is executed")
     
@@ -19,7 +19,7 @@ def on_login_page(sayfa, docstring):
 
 
 @given('the user clicks giris yap button')
-def _(sayfa):
+def _(yeni_sayfa):
     """the user clicks giris yap button."""
     print("\nthe step 2 is executed")
     # sayfa.locator("span[class='wl-hide']").wait_for(state="visible")
@@ -28,7 +28,7 @@ def _(sayfa):
 
     
 @when('the user enters valid credentials')
-def enter_valid_credentials(sayfa):
+def enter_valid_credentials(yeni_sayfa):
     """the user enters valids credentials."""
     print("\nthe step 3 is executed")
     # sayfa.locator("#auth-email").fill("furkankavrik@gmail.com")
@@ -36,7 +36,7 @@ def enter_valid_credentials(sayfa):
 
 
 @when('the user clicks kabul et button')
-def _(sayfa):
+def _(yeni_sayfa):
     """the user clicks kabul et button."""
     print("\nthe step 4 is executed")
     # sayfa.get_by_test_id("user-modal-sign-in-component-code-btn").click()
