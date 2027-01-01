@@ -18,6 +18,7 @@ markers = [
     "big_numbers: triggers the test for the values in second example",
     "komple:  triggers the  post - put - patch - delete api operations consecutively",
     "now: this tag is created for experimental purposes while trying new feature",
+    "iptal:newly added tag for cancelled tests",
     ]
 
 base_url = "https://jsonplaceholder.typicode.com"
